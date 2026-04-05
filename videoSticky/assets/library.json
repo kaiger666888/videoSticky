@@ -1,47 +1,148 @@
 {
-  "version": "1.0",
-  "description": "Default asset library for videoSticky visual overlays",
+  "version": "2.0",
+  "description": "Enhanced asset library for videoSticky visual overlays",
   "mappings": {
     "love": [
-      {"keyword": "love", "type": "emoji", "path": "assets/emoji/heart.png"},
-      {"keyword": "love", "type": "sticker", "path": "assets/stickers/love.png"}
+      {"keyword": "love", "type": "emoji", "path": "assets/emoji/heart.png", "tags": ["heart", "affection", "romance"], "metadata": {"format": "png", "category": "emotions"}},
+      {"keyword": "love", "type": "sticker", "path": "assets/stickers/love.png", "tags": ["heart", "affection", "romance"], "metadata": {"width": 200, "height": 200, "format": "png"}}
     ],
     "happy": [
-      {"keyword": "happy", "type": "emoji", "path": "assets/emoji/smile.png"},
-      {"keyword": "happy", "type": "sticker", "path": "assets/stickers/happy.png"}
+      {"keyword": "happy", "type": "emoji", "path": "assets/emoji/smile.png", "tags": ["joy", "smile", "glad", "cheerful"], "metadata": {"format": "png", "category": "emotions"}},
+      {"keyword": "happy", "type": "sticker", "path": "assets/stickers/happy.png", "tags": ["joy", "smile", "glad"], "metadata": {"width": 200, "height": 200, "format": "png"}}
     ],
     "sad": [
-      {"keyword": "sad", "type": "emoji", "path": "assets/emoji/sad.png"}
+      {"keyword": "sad", "type": "emoji", "path": "assets/emoji/sad.png", "tags": ["unhappy", "cry", "tear", "down"], "metadata": {"format": "png", "category": "emotions"}},
+      {"keyword": "sad", "type": "sticker", "path": "assets/stickers/sad.png", "tags": ["unhappy", "cry", "down"], "metadata": {"width": 200, "height": 200, "format": "png"}}
     ],
     "fire": [
-      {"keyword": "fire", "type": "emoji", "path": "assets/emoji/fire.png"},
-      {"keyword": "fire", "type": "sticker", "path": "assets/stickers/fire.png"}
+      {"keyword": "fire", "type": "emoji", "path": "assets/emoji/fire.png", "tags": ["hot", "flame", "trend", "lit"], "metadata": {"format": "png", "category": "nature"}},
+      {"keyword": "fire", "type": "sticker", "path": "assets/stickers/fire.png", "tags": ["hot", "trend", "lit"], "metadata": {"width": 200, "height": 200, "format": "png"}}
     ],
     "star": [
-      {"keyword": "star", "type": "emoji", "path": "assets/emoji/star.png"},
-      {"keyword": "star", "type": "icon", "path": "assets/icons/star.png"}
+      {"keyword": "star", "type": "emoji", "path": "assets/emoji/star.png", "tags": ["bright", "shine", "favorite", "rating"], "metadata": {"format": "png", "category": "symbols"}},
+      {"keyword": "star", "type": "icon", "path": "assets/icons/star.png", "tags": ["favorite", "bright", "rating"], "metadata": {"width": 64, "height": 64, "format": "png"}}
     ],
     "error": [
-      {"keyword": "error", "type": "icon", "path": "assets/icons/error.png"}
+      {"keyword": "error", "type": "icon", "path": "assets/icons/error.png", "tags": ["bug", "fail", "alert", "warning", "mistake"], "metadata": {"width": 64, "height": 64, "format": "png"}},
+      {"keyword": "error", "type": "text_box", "path": "assets/text_boxes/error_box.png", "tags": ["bug", "fail", "alert"], "metadata": {"format": "png"}}
     ],
     "music": [
-      {"keyword": "music", "type": "emoji", "path": "assets/emoji/music.png"},
-      {"keyword": "music", "type": "sticker", "path": "assets/stickers/music.png"}
+      {"keyword": "music", "type": "emoji", "path": "assets/emoji/music.png", "tags": ["song", "melody", "note", "audio"], "metadata": {"format": "png", "category": "activities"}},
+      {"keyword": "music", "type": "sticker", "path": "assets/stickers/music.png", "tags": ["song", "melody", "note"], "metadata": {"width": 200, "height": 200, "format": "png"}}
     ],
     "mountain": [
-      {"keyword": "mountain", "type": "illustration", "path": "assets/illustrations/mountain.png"}
+      {"keyword": "mountain", "type": "illustration", "path": "assets/illustrations/mountain.png", "tags": ["nature", "landscape", "peak", "hiking"], "metadata": {"width": 400, "height": 400, "format": "png"}}
     ],
     "ocean": [
-      {"keyword": "ocean", "type": "illustration", "path": "assets/illustrations/ocean.png"}
+      {"keyword": "ocean", "type": "illustration", "path": "assets/illustrations/ocean.png", "tags": ["nature", "sea", "wave", "beach"], "metadata": {"width": 400, "height": 400, "format": "png"}}
     ],
     "forest": [
-      {"keyword": "forest", "type": "illustration", "path": "assets/illustrations/forest.png"}
+      {"keyword": "forest", "type": "illustration", "path": "assets/illustrations/forest.png", "tags": ["nature", "tree", "wood", "green"], "metadata": {"width": 400, "height": 400, "format": "png"}}
     ],
     "city": [
-      {"keyword": "city", "type": "illustration", "path": "assets/illustrations/city.png"}
+      {"keyword": "city", "type": "illustration", "path": "assets/illustrations/city.png", "tags": ["urban", "building", "skyline", "downtown"], "metadata": {"width": 400, "height": 400, "format": "png"}}
     ],
     "sunset": [
-      {"keyword": "sunset", "type": "illustration", "path": "assets/illustrations/sunset.png"}
+      {"keyword": "sunset", "type": "illustration", "path": "assets/illustrations/sunset.png", "tags": ["nature", "evening", "sky", "dusk"], "metadata": {"width": 400, "height": 400, "format": "png"}}
+    ],
+    "angry": [
+      {"keyword": "angry", "type": "emoji", "path": "assets/emoji/angry.png", "tags": ["mad", "rage", "furious", "annoyed"], "metadata": {"format": "png", "category": "emotions"}},
+      {"keyword": "angry", "type": "sticker", "path": "assets/stickers/angry.png", "tags": ["mad", "rage", "furious"], "metadata": {"width": 200, "height": 200, "format": "png"}}
+    ],
+    "laugh": [
+      {"keyword": "laugh", "type": "emoji", "path": "assets/emoji/laugh.png", "tags": ["funny", "lol", "haha", "comedy", "joke"], "metadata": {"format": "png", "category": "emotions"}},
+      {"keyword": "laugh", "type": "sticker", "path": "assets/stickers/laugh.png", "tags": ["funny", "lol", "haha"], "metadata": {"width": 200, "height": 200, "format": "png"}}
+    ],
+    "cool": [
+      {"keyword": "cool", "type": "emoji", "path": "assets/emoji/cool.png", "tags": ["awesome", "chill", "neat", "amazing"], "metadata": {"format": "png", "category": "emotions"}},
+      {"keyword": "cool", "type": "sticker", "path": "assets/stickers/cool.png", "tags": ["awesome", "chill", "swag"], "metadata": {"width": 200, "height": 200, "format": "png"}}
+    ],
+    "think": [
+      {"keyword": "think", "type": "emoji", "path": "assets/emoji/think.png", "tags": ["idea", "ponder", "brain", "mind"], "metadata": {"format": "png", "category": "emotions"}},
+      {"keyword": "think", "type": "sticker", "path": "assets/stickers/think.png", "tags": ["idea", "ponder", "mind"], "metadata": {"width": 200, "height": 200, "format": "png"}}
+    ],
+    "sleep": [
+      {"keyword": "sleep", "type": "emoji", "path": "assets/emoji/sleep.png", "tags": ["tired", "zzz", "nap", "rest", "yawn"], "metadata": {"format": "png", "category": "emotions"}},
+      {"keyword": "sleep", "type": "sticker", "path": "assets/stickers/sleep.png", "tags": ["tired", "zzz", "nap"], "metadata": {"width": 200, "height": 200, "format": "png"}}
+    ],
+    "celebrate": [
+      {"keyword": "celebrate", "type": "emoji", "path": "assets/emoji/celebrate.png", "tags": ["party", "congrats", "cheers", "yay"], "metadata": {"format": "png", "category": "activities"}},
+      {"keyword": "celebrate", "type": "sticker", "path": "assets/stickers/celebrate.png", "tags": ["party", "congrats", "cheers"], "metadata": {"width": 200, "height": 200, "format": "png"}}
+    ],
+    "code": [
+      {"keyword": "code", "type": "text_box", "path": "assets/text_boxes/code_box.png", "tags": ["programming", "developer", "software", "hack"], "metadata": {"format": "png"}},
+      {"keyword": "code", "type": "sticker", "path": "assets/stickers/code.png", "tags": ["programming", "developer", "software"], "metadata": {"width": 200, "height": 200, "format": "png"}}
+    ],
+    "rocket": [
+      {"keyword": "rocket", "type": "emoji", "path": "assets/emoji/rocket.png", "tags": ["launch", "fast", "boost", "space"], "metadata": {"format": "png", "category": "symbols"}},
+      {"keyword": "rocket", "type": "sticker", "path": "assets/stickers/rocket.png", "tags": ["launch", "fast", "boost"], "metadata": {"width": 200, "height": 200, "format": "png"}}
+    ],
+    "success": [
+      {"keyword": "success", "type": "emoji", "path": "assets/emoji/success.png", "tags": ["win", "trophy", "champion", "achieve"], "metadata": {"format": "png", "category": "symbols"}},
+      {"keyword": "success", "type": "sticker", "path": "assets/stickers/success.png", "tags": ["win", "trophy", "champion"], "metadata": {"width": 200, "height": 200, "format": "png"}}
+    ],
+    "coffee": [
+      {"keyword": "coffee", "type": "emoji", "path": "assets/emoji/coffee.png", "tags": ["caffeine", "morning", "espresso", "latte"], "metadata": {"format": "png", "category": "food"}},
+      {"keyword": "coffee", "type": "sticker", "path": "assets/stickers/coffee.png", "tags": ["caffeine", "morning", "espresso"], "metadata": {"width": 200, "height": 200, "format": "png"}}
+    ],
+    "dog": [
+      {"keyword": "dog", "type": "emoji", "path": "assets/emoji/dog.png", "tags": ["puppy", "pet", "woof", "cute"], "metadata": {"format": "png", "category": "animals"}},
+      {"keyword": "dog", "type": "sticker", "path": "assets/stickers/dog.png", "tags": ["puppy", "pet", "woof"], "metadata": {"width": 200, "height": 200, "format": "png"}}
+    ],
+    "cat": [
+      {"keyword": "cat", "type": "emoji", "path": "assets/emoji/cat.png", "tags": ["kitty", "pet", "meow", "cute"], "metadata": {"format": "png", "category": "animals"}},
+      {"keyword": "cat", "type": "sticker", "path": "assets/stickers/cat.png", "tags": ["kitty", "pet", "meow"], "metadata": {"width": 200, "height": 200, "format": "png"}}
+    ],
+    "money": [
+      {"keyword": "money", "type": "emoji", "path": "assets/emoji/money.png", "tags": ["cash", "dollar", "coin", "wealth", "rich"], "metadata": {"format": "png", "category": "symbols"}}
+    ],
+    "rain": [
+      {"keyword": "rain", "type": "emoji", "path": "assets/emoji/rain.png", "tags": ["storm", "drizzle", "shower", "water"], "metadata": {"format": "png", "category": "nature"}}
+    ],
+    "sun": [
+      {"keyword": "sun", "type": "emoji", "path": "assets/emoji/sun.png", "tags": ["sunshine", "sunny", "daylight", "bright"], "metadata": {"format": "png", "category": "nature"}}
+    ],
+    "moon": [
+      {"keyword": "moon", "type": "emoji", "path": "assets/emoji/moon.png", "tags": ["night", "lunar", "crescent", "midnight"], "metadata": {"format": "png", "category": "nature"}}
+    ],
+    "flower": [
+      {"keyword": "flower", "type": "emoji", "path": "assets/emoji/flower.png", "tags": ["bloom", "rose", "petal", "garden"], "metadata": {"format": "png", "category": "nature"}}
+    ],
+    "snow": [
+      {"keyword": "snow", "type": "emoji", "path": "assets/emoji/snow.png", "tags": ["winter", "ice", "frost", "cold"], "metadata": {"format": "png", "category": "nature"}}
+    ],
+    "earth": [
+      {"keyword": "earth", "type": "emoji", "path": "assets/emoji/earth.png", "tags": ["globe", "world", "planet", "nature"], "metadata": {"format": "png", "category": "nature"}}
+    ],
+    "ghost": [
+      {"keyword": "ghost", "type": "emoji", "path": "assets/emoji/ghost.png", "tags": ["spooky", "boo", "phantom", "spirit"], "metadata": {"format": "png", "category": "smileys"}}
+    ],
+    "lightning": [
+      {"keyword": "lightning", "type": "emoji", "path": "assets/emoji/lightning.png", "tags": ["thunder", "bolt", "electric", "fast", "energy"], "metadata": {"format": "png", "category": "nature"}}
+    ],
+    "desert": [
+      {"keyword": "desert", "type": "illustration", "path": "assets/illustrations/desert.png", "tags": ["nature", "sand", "dry", "hot"], "metadata": {"width": 400, "height": 400, "format": "png"}}
+    ],
+    "space": [
+      {"keyword": "space", "type": "illustration", "path": "assets/illustrations/space.png", "tags": ["cosmos", "galaxy", "planet", "universe"], "metadata": {"width": 400, "height": 400, "format": "png"}}
+    ],
+    "rainbow": [
+      {"keyword": "rainbow", "type": "illustration", "path": "assets/illustrations/rainbow.png", "tags": ["color", "hope", "sky"], "metadata": {"width": 400, "height": 400, "format": "png"}}
+    ],
+    "trophy": [
+      {"keyword": "trophy", "type": "icon", "path": "assets/icons/trophy.png", "tags": ["win", "champion", "first", "victory"], "metadata": {"width": 64, "height": 64, "format": "png"}}
+    ],
+    "check": [
+      {"keyword": "check", "type": "icon", "path": "assets/icons/check.png", "tags": ["done", "complete", "yes", "ok", "success"], "metadata": {"width": 64, "height": 64, "format": "png"}}
+    ],
+    "warning": [
+      {"keyword": "warning", "type": "icon", "path": "assets/icons/warning.png", "tags": ["alert", "caution", "danger"], "metadata": {"width": 64, "height": 64, "format": "png"}}
+    ],
+    "info": [
+      {"keyword": "info", "type": "icon", "path": "assets/icons/info.png", "tags": ["information", "help", "question", "tip"], "metadata": {"width": 64, "height": 64, "format": "png"}}
+    ],
+    "heart": [
+      {"keyword": "heart", "type": "icon", "path": "assets/icons/heart.png", "tags": ["love", "like", "favorite", "emotion"], "metadata": {"width": 64, "height": 64, "format": "png"}}
     ]
   }
 }

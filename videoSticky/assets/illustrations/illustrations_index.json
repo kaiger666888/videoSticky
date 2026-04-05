@@ -1,0 +1,20 @@
+{
+  "version": "1.0",
+  "description": "Index of illustration assets for videoSticky",
+  "illustrations": [
+    {"keyword": "mountain", "path": "assets/illustrations/mountain.png", "tags": ["nature", "landscape", "peak", "outdoor", "hiking"], "metadata": {"width": 400, "height": 400, "format": "png"}},
+    {"keyword": "ocean", "path": "assets/illustrations/ocean.png", "tags": ["nature", "sea", "water", "wave", "beach"], "metadata": {"width": 400, "height": 400, "format": "png"}},
+    {"keyword": "forest", "path": "assets/illustrations/forest.png", "tags": ["nature", "tree", "wood", "green", "jungle"], "metadata": {"width": 400, "height": 400, "format": "png"}},
+    {"keyword": "city", "path": "assets/illustrations/city.png", "tags": ["urban", "building", "skyline", "downtown", "metropolis"], "metadata": {"width": 400, "height": 400, "format": "png"}},
+    {"keyword": "sunset", "path": "assets/illustrations/sunset.png", "tags": ["nature", "evening", "sky", "dusk", "twilight"], "metadata": {"width": 400, "height": 400, "format": "png"}},
+    {"keyword": "desert", "path": "assets/illustrations/desert.png", "tags": ["nature", "sand", "dry", "hot", "cactus"], "metadata": {"width": 400, "height": 400, "format": "png"}},
+    {"keyword": "space", "path": "assets/illustrations/space.png", "tags": ["cosmos", "star", "galaxy", "planet", "universe"], "metadata": {"width": 400, "height": 400, "format": "png"}},
+    {"keyword": "underwater", "path": "assets/illustrations/underwater.png", "tags": ["ocean", "sea", "fish", "coral", "deep"], "metadata": {"width": 400, "height": 400, "format": "png"}},
+    {"keyword": "garden", "path": "assets/illustrations/garden.png", "tags": ["nature", "flower", "plant", "bloom", "green"], "metadata": {"width": 400, "height": 400, "format": "png"}},
+    {"keyword": "snowscape", "path": "assets/illustrations/snowscape.png", "tags": ["winter", "snow", "cold", "ice", "frost"], "metadata": {"width": 400, "height": 400, "format": "png"}},
+    {"keyword": "volcano", "path": "assets/illustrations/volcano.png", "tags": ["nature", "lava", "eruption", "fire", "mountain"], "metadata": {"width": 400, "height": 400, "format": "png"}},
+    {"keyword": "rainbow", "path": "assets/illustrations/rainbow.png", "tags": ["nature", "color", "hope", "sky", "rain"], "metadata": {"width": 400, "height": 400, "format": "png"}},
+    {"keyword": "countryside", "path": "assets/illustrations/countryside.png", "tags": ["nature", "rural", "farm", "peaceful", "field"], "metadata": {"width": 400, "height": 400, "format": "png"}},
+    {"keyword": "waterfall", "path": "assets/illustrations/waterfall.png", "tags": ["nature", "water", "cascade", "fall"], "metadata": {"width": 400, "height": 400, "format": "png"}}
+  ]
+}

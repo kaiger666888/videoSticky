@@ -6,6 +6,6 @@ and stickers. Provides lookup and resolution of visual assets
 based on keyword matching.
 """
 
-from videoSticky.assets.manager import AssetManager
+from videoSticky.assets.manager import AssetManager, AssetRef
 
-__all__ = ["AssetManager"]
+__all__ = ["AssetManager", "AssetRef"]

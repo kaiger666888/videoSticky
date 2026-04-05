@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "description": "Index of sticker assets for videoSticky",
+  "stickers": [
+    {"keyword": "love", "path": "assets/stickers/love.png", "tags": ["heart", "affection", "romance", "adore"], "metadata": {"width": 200, "height": 200, "format": "png"}},
+    {"keyword": "happy", "path": "assets/stickers/happy.png", "tags": ["joy", "smile", "glad", "cheerful"], "metadata": {"width": 200, "height": 200, "format": "png"}},
+    {"keyword": "fire", "path": "assets/stickers/fire.png", "tags": ["hot", "trend", "lit", "flame"], "metadata": {"width": 200, "height": 200, "format": "png"}},
+    {"keyword": "music", "path": "assets/stickers/music.png", "tags": ["song", "melody", "note", "audio"], "metadata": {"width": 200, "height": 200, "format": "png"}},
+    {"keyword": "laugh", "path": "assets/stickers/laugh.png", "tags": ["funny", "lol", "haha", "comedy"], "metadata": {"width": 200, "height": 200, "format": "png"}},
+    {"keyword": "cool", "path": "assets/stickers/cool.png", "tags": ["awesome", "chill", "swag", "neat"], "metadata": {"width": 200, "height": 200, "format": "png"}},
+    {"keyword": "wow", "path": "assets/stickers/wow.png", "tags": ["amazing", "surprise", "shock"], "metadata": {"width": 200, "height": 200, "format": "png"}},
+    {"keyword": "sad", "path": "assets/stickers/sad.png", "tags": ["unhappy", "cry", "tear", "down"], "metadata": {"width": 200, "height": 200, "format": "png"}},
+    {"keyword": "angry", "path": "assets/stickers/angry.png", "tags": ["mad", "rage", "furious"], "metadata": {"width": 200, "height": 200, "format": "png"}},
+    {"keyword": "think", "path": "assets/stickers/think.png", "tags": ["idea", "ponder", "brain", "mind"], "metadata": {"width": 200, "height": 200, "format": "png"}},
+    {"keyword": "sleep", "path": "assets/stickers/sleep.png", "tags": ["tired", "zzz", "nap", "rest"], "metadata": {"width": 200, "height": 200, "format": "png"}},
+    {"keyword": "celebrate", "path": "assets/stickers/celebrate.png", "tags": ["party", "congrats", "cheers", "yay"], "metadata": {"width": 200, "height": 200, "format": "png"}},
+    {"keyword": "code", "path": "assets/stickers/code.png", "tags": ["programming", "developer", "software", "hack"], "metadata": {"width": 200, "height": 200, "format": "png"}},
+    {"keyword": "rocket", "path": "assets/stickers/rocket.png", "tags": ["launch", "fast", "boost", "space"], "metadata": {"width": 200, "height": 200, "format": "png"}},
+    {"keyword": "success", "path": "assets/stickers/success.png", "tags": ["win", "trophy", "champion", "achieve"], "metadata": {"width": 200, "height": 200, "format": "png"}},
+    {"keyword": "coffee", "path": "assets/stickers/coffee.png", "tags": ["caffeine", "morning", "espresso", "latte"], "metadata": {"width": 200, "height": 200, "format": "png"}},
+    {"keyword": "dog", "path": "assets/stickers/dog.png", "tags": ["puppy", "pet", "woof", "cute"], "metadata": {"width": 200, "height": 200, "format": "png"}},
+    {"keyword": "cat", "path": "assets/stickers/cat.png", "tags": ["kitty", "pet", "meow", "cute"], "metadata": {"width": 200, "height": 200, "format": "png"}}
+  ]
+}

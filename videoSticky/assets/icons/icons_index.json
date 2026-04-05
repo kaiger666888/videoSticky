@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "description": "Index of icon assets for videoSticky",
+  "icons": [
+    {"keyword": "star", "path": "assets/icons/star.png", "tags": ["favorite", "bright", "shine", "rating"], "metadata": {"width": 64, "height": 64, "format": "png"}},
+    {"keyword": "error", "path": "assets/icons/error.png", "tags": ["bug", "fail", "alert", "warning", "mistake"], "metadata": {"width": 64, "height": 64, "format": "png"}},
+    {"keyword": "check", "path": "assets/icons/check.png", "tags": ["done", "complete", "yes", "ok", "success"], "metadata": {"width": 64, "height": 64, "format": "png"}},
+    {"keyword": "warning", "path": "assets/icons/warning.png", "tags": ["alert", "caution", "danger", "exclamation"], "metadata": {"width": 64, "height": 64, "format": "png"}},
+    {"keyword": "info", "path": "assets/icons/info.png", "tags": ["information", "help", "question", "tip"], "metadata": {"width": 64, "height": 64, "format": "png"}},
+    {"keyword": "heart", "path": "assets/icons/heart.png", "tags": ["love", "like", "favorite", "emotion"], "metadata": {"width": 64, "height": 64, "format": "png"}},
+    {"keyword": "lock", "path": "assets/icons/lock.png", "tags": ["secure", "safe", "privacy", "password"], "metadata": {"width": 64, "height": 64, "format": "png"}},
+    {"keyword": "unlock", "path": "assets/icons/unlock.png", "tags": ["open", "access", "free"], "metadata": {"width": 64, "height": 64, "format": "png"}},
+    {"keyword": "settings", "path": "assets/icons/settings.png", "tags": ["config", "gear", "preference", "option"], "metadata": {"width": 64, "height": 64, "format": "png"}},
+    {"keyword": "play", "path": "assets/icons/play.png", "tags": ["video", "start", "begin", "media"], "metadata": {"width": 64, "height": 64, "format": "png"}},
+    {"keyword": "pause", "path": "assets/icons/pause.png", "tags": ["video", "stop", "wait", "media"], "metadata": {"width": 64, "height": 64, "format": "png"}},
+    {"keyword": "code", "path": "assets/icons/code.png", "tags": ["programming", "developer", "brackets"], "metadata": {"width": 64, "height": 64, "format": "png"}},
+    {"keyword": "link", "path": "assets/icons/link.png", "tags": ["url", "connect", "share", "chain"], "metadata": {"width": 64, "height": 64, "format": "png"}},
+    {"keyword": "clock", "path": "assets/icons/clock.png", "tags": ["time", "hour", "minute", "schedule"], "metadata": {"width": 64, "height": 64, "format": "png"}},
+    {"keyword": "home", "path": "assets/icons/home.png", "tags": ["house", "main", "start", "landing"], "metadata": {"width": 64, "height": 64, "format": "png"}},
+    {"keyword": "user", "path": "assets/icons/user.png", "tags": ["person", "profile", "account", "avatar"], "metadata": {"width": 64, "height": 64, "format": "png"}},
+    {"keyword": "mail", "path": "assets/icons/mail.png", "tags": ["email", "message", "send", "contact"], "metadata": {"width": 64, "height": 64, "format": "png"}},
+    {"keyword": "download", "path": "assets/icons/download.png", "tags": ["save", "file", "get"], "metadata": {"width": 64, "height": 64, "format": "png"}},
+    {"keyword": "upload", "path": "assets/icons/upload.png", "tags": ["send", "file", "share"], "metadata": {"width": 64, "height": 64, "format": "png"}},
+    {"keyword": "search", "path": "assets/icons/search.png", "tags": ["find", "lookup", "magnify", "query"], "metadata": {"width": 64, "height": 64, "format": "png"}}
+  ]
+}

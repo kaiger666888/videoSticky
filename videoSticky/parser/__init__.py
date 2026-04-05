@@ -1,10 +1,17 @@
-"""
-Parser sub-package for subtitle file handling.
+"""Parser sub-package for subtitle file handling."""
 
-Provides parsers for various subtitle formats (SRT, ASS, etc.) that
-extract timed text entries for downstream keyword analysis.
-"""
+from videoSticky.parser.srt_parser import (
+    SubtitleBlock,
+    SubtitleSegment,
+    extract_timeline,
+    parse_srt,
+    segment_by_scene,
+)
 
-from videoSticky.parser.srt_parser import SRTParser
-
-__all__ = ["SRTParser"]
+__all__ = [
+    "SubtitleBlock",
+    "SubtitleSegment",
+    "extract_timeline",
+    "parse_srt",
+    "segment_by_scene",
+]

@@ -1,35 +1,38 @@
-# videoSticky
+# videoSticky 🎬
 
-A Python CLI tool that enriches videos with contextual visual stickers, emoji, icons, and illustrations based on SRT subtitle keyword analysis.
+**Subtitle-driven video visual enhancement CLI**
 
-## Overview
-
-videoSticky analyzes your video's subtitle file, extracts meaningful keywords from each timed entry, and automatically overlays matching visual assets onto the video. It produces an Edit Decision List (EDL) that maps timestamps to visual elements, then renders the final composited video.
-
-```
-SRT Subtitles → Keyword Extraction → Asset Resolution → EDL Generation → Video Rendering
-```
+Analyze SRT subtitles, extract keywords, match them to visual assets (stickers, emoji, icons, illustrations), and render overlays onto your video.
 
 ## Features
 
-- **SRT Parsing** — Robust parsing of SubRip (.srt) files with fallback regex parser
-- **Keyword Extraction** — Smart keyword identification with stop-word filtering
-- **Asset Library** — JSON-based asset mapping with filesystem fallback search
-- **Visual Types** — Supports emoji, icons, illustrations, and stickers
-- **EDL Pipeline** — Structured Edit Decision List with timing, layout, and animation
-- **Video Rendering** — MoviePy-based compositing with positioning and animation
-- **Live Preview** — Browser-based interactive preview server for EDL review
-- **Layered Config** — Global, project, and CLI-level configuration with merge priority
+- **SRT Parsing** — Parse SRT subtitle files into structured timeline segments
+- **Smart Keyword Analysis** — TF-IDF + pattern matching for automatic keyword extraction
+- **LLM Integration** — Optional LLM-powered analysis (with rule-based fallback)
+- **Asset Library** — Built-in emoji map, illustration/sticker/icon indices with fuzzy matching
+- **Video Rendering** — FFmpeg-powered compositing with animations (fade-in, pop-in, slide-up, bounce)
+- **5 Overlay Types** — text_box, emoji, illustration, sticker/meme, combo
+- **5 Layout Positions** — top-left, top-right, bottom-left, bottom-right, center
+- **Interactive Preview** — Web-based preview with timeline, markers, and detail panel
+- **CLI-first** — Full Click-based CLI with init, run, preview, and assets commands
+
+## Requirements
+
+- Python 3.10+
+- FFmpeg (must be on PATH)
+- Pillow
 
 ## Installation
 
 ```bash
+# Clone the repo
+git clone https://github.com/kaiger666888/videoSticky.git
+cd videoSticky
+
+# Install in editable mode
 pip install -e .
-```
 
-Or with development dependencies:
-
-```bash
+# Or install dev dependencies
 pip install -e ".[dev]"
 ```
 
@@ -39,100 +42,122 @@ pip install -e ".[dev]"
 
 ```bash
 videoSticky init ./my-project
+cd my-project
 ```
-
-This creates a `.videoSticky.yaml` config file and asset directories.
 
 ### 2. Run the full pipeline
 
 ```bash
-videoSticky run --video input.mp4 --srt subtitles.srt --output output.mp4
+videoSticky run video.mp4 --srt subtitles.srt -o output.mp4
 ```
 
-### 3. Preview the EDL interactively
+### 3. Preview the EDL
 
 ```bash
-videoSticky preview --video input.mp4 --srt subtitles.srt
+# After running with --edl-output
+videoSticky preview video.mp4 --edl edl.json --port 8080
 ```
 
-Opens a browser-based preview at `http://127.0.0.1:8765`.
+## CLI Reference
 
-## Configuration
+### `videoSticky run <video>`
 
-videoSticky uses a layered configuration system (lowest to highest priority):
+Full pipeline: parse SRT → keywords → EDL → render.
 
-| Priority | Location | Description |
-|----------|----------|-------------|
-| 1 (low) | `~/.videoSticky/config.yaml` | Global user config |
-| 2 | `.videoSticky.yaml` (cwd) | Project-level config |
-| 3 (high) | `--config FILE` | Explicit CLI config |
+```bash
+videoSticky run video.mp4 --srt subtitles.srt [OPTIONS]
 
-See `config.example.yaml` for all available options.
+Options:
+  -o, --output PATH      Output video path (default: <input>_stickied.mp4)
+  -m, --model MODEL      LLM model for analysis (default: "default")
+  --assets-dir PATH      Custom assets directory
+  --preview              Launch preview server after rendering
+  --dry-run              Generate EDL only, skip rendering
+  --no-llm               Use rule-based analysis (no LLM)
+  --edl-output PATH      Save EDL JSON to file
+  -v, --verbose          Enable verbose logging
+```
 
-## Project Structure
+### `videoSticky preview <video>`
+
+Launch interactive preview server.
+
+```bash
+videoSticky preview video.mp4 --edl edl.json [--port PORT] [--host HOST]
+```
+
+### `videoSticky init [directory]`
+
+Initialize a new project with config and asset directories.
+
+### `videoSticky assets`
+
+Manage visual assets.
+
+```bash
+videoSticky assets --list              # List all assets
+videoSticky assets --search "fire"     # Search assets
+videoSticky assets --categories        # List categories
+videoSticky assets --add image.png --keyword "fire" --type sticker
+```
+
+## Overlay Types
+
+| Type | Description | Example |
+|------|-------------|---------|
+| `text_box` | Semi-transparent rounded rect + white text | Technical terms, data |
+| `emoji` | Large emoji character | Emotional highlights |
+| `illustration` | Vector illustration from library | Concepts, scenes |
+| `sticker` | Decorative sticker image | Humor, emphasis |
+| `meme` | Meme template image | Internet humor |
+| `combo` | Text + emoji side by side | Combined emphasis |
+
+## Animations
+
+| Animation | Effect |
+|-----------|--------|
+| `fade-in` | Gradual opacity increase |
+| `pop-in` | Scale from 50% to 100% |
+| `slide-up` | Slide from below |
+| `bounce` | Bounce effect |
+| `none` | No animation |
+
+## Architecture
 
 ```
 videoSticky/
-├── pyproject.toml          # Build configuration (hatchling)
-├── README.md
-├── config.example.yaml     # Example configuration
-├── requirements.txt        # Python dependencies
-├── videoSticky/
-│   ├── __init__.py
-│   ├── cli.py              # Click CLI (run, preview, init)
-│   ├── config.py           # Layered YAML configuration
-│   ├── edl.py              # EDL data models (Pydantic)
-│   ├── parser/
-│   │   ├── __init__.py
-│   │   └── srt_parser.py   # SRT subtitle parser
-│   ├── agent/
-│   │   ├── __init__.py
-│   │   └── keyword_agent.py  # Keyword extraction agent
-│   ├── assets/
-│   │   ├── __init__.py
-│   │   ├── manager.py      # Asset library manager
-│   │   ├── library.json    # Keyword-to-asset mappings
-│   │   ├── emoji/          # Emoji assets
-│   │   ├── icons/          # Icon assets
-│   │   ├── illustrations/  # Illustration assets
-│   │   └── stickers/       # Sticker assets
-│   ├── renderer/
-│   │   ├── __init__.py
-│   │   └── video_renderer.py  # MoviePy video compositor
-│   └── preview/
-│       ├── __init__.py
-│       └── server.py       # HTTP preview server
-└── tests/
-    └── test_srt_parser.py  # Parser unit tests
+├── cli.py              # Click CLI entry point
+├── config.py           # Pydantic configuration models
+├── edl.py              # EDL data models (EDLEntry, EDL)
+├── parser/             # SRT subtitle parsing
+│   └── srt_parser.py
+├── agent/              # Keyword extraction agent
+│   └── keyword_agent.py
+├── assets/             # Asset library management
+│   ├── manager.py
+│   ├── library.json
+│   ├── emoji/
+│   ├── illustrations/
+│   ├── stickers/
+│   └── icons/
+├── renderer/           # Video rendering engine (FFmpeg)
+│   └── video_renderer.py
+└── preview/            # Interactive preview server
+    └── server.py
 ```
 
-## EDL Data Model
-
-The Edit Decision List is the core data structure that drives the rendering pipeline:
-
-```python
-EDLEntry:
-  timestamp: timedelta        # When the overlay starts
-  end_timestamp: timedelta    # When the overlay ends
-  keyword: str                # Trigger keyword
-  visual_type: str            # emoji | icon | illustration | sticker
-  assets: list[str]           # Resolved asset file paths
-  layout: str                 # Screen position (top-right, bottom-left, etc.)
-  animation: str              # fade-in | pop | bounce | slide-in
-  duration_ms: int            # Display duration in milliseconds
-  custom_text: str | None     # Optional custom text overlay
-```
-
-## Running Tests
+## Development
 
 ```bash
-pytest
-```
+# Install dev dependencies
+pip install -e ".[dev]"
 
-With coverage:
+# Run tests
+pytest tests/ -v
 
-```bash
-pytest --cov=videoSticky
+# Run specific test
+pytest tests/test_renderer.py -v
+pytest tests/test_integration.py -v
 ```
 
 ## License
