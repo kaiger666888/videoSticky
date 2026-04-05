@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "description": "Default asset library for videoSticky visual overlays",
+  "mappings": {
+    "love": [
+      {"keyword": "love", "type": "emoji", "path": "assets/emoji/heart.png"},
+      {"keyword": "love", "type": "sticker", "path": "assets/stickers/love.png"}
+    ],
+    "happy": [
+      {"keyword": "happy", "type": "emoji", "path": "assets/emoji/smile.png"},
+      {"keyword": "happy", "type": "sticker", "path": "assets/stickers/happy.png"}
+    ],
+    "sad": [
+      {"keyword": "sad", "type": "emoji", "path": "assets/emoji/sad.png"}
+    ],
+    "fire": [
+      {"keyword": "fire", "type": "emoji", "path": "assets/emoji/fire.png"},
+      {"keyword": "fire", "type": "sticker", "path": "assets/stickers/fire.png"}
+    ],
+    "star": [
+      {"keyword": "star", "type": "emoji", "path": "assets/emoji/star.png"},
+      {"keyword": "star", "type": "icon", "path": "assets/icons/star.png"}
+    ],
+    "error": [
+      {"keyword": "error", "type": "icon", "path": "assets/icons/error.png"}
+    ],
+    "music": [
+      {"keyword": "music", "type": "emoji", "path": "assets/emoji/music.png"},
+      {"keyword": "music", "type": "sticker", "path": "assets/stickers/music.png"}
+    ],
+    "mountain": [
+      {"keyword": "mountain", "type": "illustration", "path": "assets/illustrations/mountain.png"}
+    ],
+    "ocean": [
+      {"keyword": "ocean", "type": "illustration", "path": "assets/illustrations/ocean.png"}
+    ],
+    "forest": [
+      {"keyword": "forest", "type": "illustration", "path": "assets/illustrations/forest.png"}
+    ],
+    "city": [
+      {"keyword": "city", "type": "illustration", "path": "assets/illustrations/city.png"}
+    ],
+    "sunset": [
+      {"keyword": "sunset", "type": "illustration", "path": "assets/illustrations/sunset.png"}
+    ]
+  }
+}

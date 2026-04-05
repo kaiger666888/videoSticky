@@ -1,0 +1,36 @@
+# videoSticky configuration example
+# Copy to ~/.videoSticky/config.yaml (global) or .videoSticky.yaml (project)
+
+video_path: null          # Path to source video
+srt_path: null            # Path to SRT subtitle file
+output_dir: ./output      # Output directory for rendered videos
+
+keywords:
+  min_length: 2           # Minimum keyword character length
+  max_per_entry: 3        # Maximum keywords extracted per subtitle entry
+  ignore_list:            # Additional words to ignore (stop words built-in)
+    - "like"
+    - "okay"
+    - "well"
+
+assets:
+  library: ./assets/library.json
+  search_paths:
+    - ./assets/emoji
+    - ./assets/icons
+    - ./assets/illustrations
+    - ./assets/stickers
+
+rendering:
+  default_duration_ms: 2000
+  max_stickers_per_frame: 3
+  resolution:
+    width: 1920
+    height: 1080
+  sticker_size:
+    width: 120
+    height: 120
+
+preview:
+  host: 127.0.0.1
+  port: 8765
